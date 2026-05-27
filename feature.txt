@@ -1,1 +1,1 @@
-Ich werde diese Datei als meinen ersten commit abspeichern.
+Ich werde diese Datei als meinen ersten commit abspeichern. Ich habe vergessen den commit zu benennen.
